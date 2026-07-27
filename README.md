@@ -76,7 +76,7 @@ slack-watchman --probe https://domain.slack.com
 ```
 
 ### Signatures
-Slack Watchman uses custom YAML signatures to detect matches in Slack. These signatures are pulled from the central [Watchman Signatures repository](https://github.com/PaperMtn/watchman-signatures). Slack Watchman automatically updates its signature base at runtime to ensure its using the latest signatures to detect secrets.
+Slack Watchman uses custom YAML signatures to detect matches in Slack. These signatures are pulled from the central [Watchman Signatures repository](https://github.com/loadsmart/watchman-signatures). Slack Watchman automatically updates its signature base at runtime to ensure its using the latest signatures to detect secrets.
 
 #### Suppressing Signatures
 You can define signatures that you want to disable when running Slack Watchman by adding their IDs to the `disabled_signatures` section of the `watchman.conf` file. For example:
@@ -91,7 +91,7 @@ slack_watchman:
     - tokens_generic_access_tokens
 ```
 
-You can find the ID of a signature in the individual YAML files in [Watchman Signatures repository](https://github.com/PaperMtn/watchman-signatures).
+You can find the ID of a signature in the individual YAML files in [Watchman Signatures repository](https://github.com/loadsmart/watchman-signatures).
 
 ### Logging
 
